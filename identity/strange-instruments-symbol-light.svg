@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Strange Instruments symbol">
+  <rect width="256" height="256" fill="#F4F1EA"/>
+  <!-- Outer right semicircle arc -->
+  <path d="M 122 66 A 62 62 0 0 1 122 190" fill="none" stroke="#2E2D27" stroke-width="2.2" stroke-linecap="butt"/>
+  <!-- Solid inner disc centered on axis -->
+  <circle cx="122" cy="128" r="29" fill="#2E2D27"/>
+  <!-- Vertical axis hairline passing cleanly through the disc -->
+  <line x1="122" y1="44" x2="122" y2="212" stroke="#2E2D27" stroke-width="2.0" stroke-linecap="butt"/>
+  <line x1="122" y1="98" x2="122" y2="158" stroke="#F4F1EA" stroke-width="2.0" stroke-linecap="butt"/>
+  <!-- Left satellite dot aligned horizontally with disc center -->
+  <circle cx="67" cy="128" r="4.6" fill="#2E2D27"/>
+</svg>

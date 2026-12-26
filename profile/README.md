@@ -1,10 +1,12 @@
-# Strange Instruments
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/strangeinstruments/.github/main/identity/strange-instruments-lockup-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/strangeinstruments/.github/main/identity/strange-instruments-lockup-light.svg">
+  <img alt="Strange Instruments" src="https://raw.githubusercontent.com/strangeinstruments/.github/main/identity/strange-instruments-lockup-light.svg" width="460">
+</picture>
 
 *Extending the faculties of humans and machines.*
 
 An independent laboratory for experimental software, computational perception and technological curiosities.
-
-![Kilburn computational photogram — SmolLM2-135M memory-write activity projected onto an equal-area Archimedean spiral](kilburn-photogram.png)
 
 ## Instruments
 
