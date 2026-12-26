@@ -13,6 +13,9 @@ An independent laboratory for experimental software, computational perception an
 **[Kilburn](https://github.com/strangeinstruments/kilburn)**  
 The invisible life of software.
 
+**[Afferent](https://github.com/strangeinstruments/afferent)**  
+Towards artificial sensation.
+
 **[Sonotank](https://github.com/strangeinstruments/sonotank)**  
 Sculpt acoustic space. Hear the geometry.
 
