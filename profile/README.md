@@ -16,6 +16,9 @@ The invisible life of software.
 **[Afferent](https://github.com/strangeinstruments/afferent)**  
 Towards artificial sensation.
 
+**[SOMA](https://github.com/strangeinstruments/soma)**  
+The machine discovers its own body.
+
 **[Sonotank](https://github.com/strangeinstruments/sonotank)**  
 Sculpt acoustic space. Hear the geometry.
 
