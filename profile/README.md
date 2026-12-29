@@ -37,3 +37,6 @@ An alternative way of inhabiting the desktop.
 Open source. Independent. Curious.
 
 [Support our work on Ko-fi](https://ko-fi.com/brack6)
+
+
+**Strange Instruments Press:** [The Night Packet](https://github.com/strangeinstruments/night-packet) — evidence-linked dispatches and a local agent receiver. [Public station](https://night-packet.jetisle32.chatgpt.site/station.html).
